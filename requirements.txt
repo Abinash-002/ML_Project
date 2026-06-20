@@ -1,0 +1,10 @@
+pandas
+numpy
+geopy
+scipy
+scikit-learn
+xgboost
+ortools
+streamlit
+plotly
+-e .
